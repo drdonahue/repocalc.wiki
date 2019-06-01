@@ -1,14 +1,15 @@
 # Dependencies
 ## Build Dependencies
-C compiler (gcc tested)
-C standard library (glibc tested)
-pkg-config
-make
-curses (Tested on ncurses 6)
+
+- C compiler (gcc tested)
+- C standard library (glibc tested)
+- pkg-config
+- make
+- ncurses (Tested on ncurses 6)
 
 ## Runtime Dependencies
-ncurses (ncurses 6 tested)
-C standard library (glibc tested)
+- ncurses (ncurses 6 tested)
+- C standard library (glibc tested)
 
 # Installation
 
