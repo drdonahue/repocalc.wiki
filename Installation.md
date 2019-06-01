@@ -13,7 +13,19 @@
 
 # Installation
 
-Currently, RepoCalc is not in any distribution's repositories. To install from source:
+## Arch Linux
+
+repocalc is available in the [AUR](https://aur.archlinux.org). To install on arch, make sure you have `base-devel` installed, then do:
+
+```bash
+$ git clone https://aur.archlinux.org/repocalc
+$ cd repocalc
+$ makepkg -si
+```
+
+## From Source
+
+If you want to customize repocalc or it is not currently available through your system's package manager, this is how you install it from source. Ensure you have make, gcc, ncurses, pkgconf, and glibc installed, then run:
 
 ```bash
 git clone https://github.com/drdonahue/repocalc
@@ -22,7 +34,7 @@ make
 sudo make install
 ```
 
-This will install RepoCalc and its manpage under /usr/local. If you want to change the install location or edit the flags for compatibility with other systems, you can change these settings in config.mk prior to building.
+This will install RepoCalc and its manpage under /usr/local. You can change this path by setting the PREFIX variable when doing make install/uninstall (eg. make PREFIX=/usr/bin install), or change the value in config.mk. If you want to edit the flags for compatibility with other systems, you can change these settings in config.mk prior to building.
 
 If this process fails for any reason, please report it to the [Issues Page](https://github.com/drdonahue/repocalc/issues). Please include in the report:
 -What operating system you are running (Linux disro, BSD, etc.)
