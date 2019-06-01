@@ -22,7 +22,7 @@ make
 sudo make install
 ```
 
-This will install RepoCalc and its manpage under /usr/local. 
+This will install RepoCalc and its manpage under /usr/local. If you want to change the install location or edit the flags for compatibility with other systems, you can change these settings in config.mk prior to building.
 
 If this process fails for any reason, please report it to the [Issues Page](https://github.com/drdonahue/repocalc/issues). Please include in the report:
 -What operating system you are running (Linux disro, BSD, etc.)
@@ -32,5 +32,6 @@ If this process fails for any reason, please report it to the [Issues Page](http
 - Your ncurses version (see man ncurses)
 
 I hope for this program to be installable on as wide a base as possible, so I will attempt to fix any issues with the build process on other systems.
+
 
 
