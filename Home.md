@@ -8,4 +8,4 @@ RepoCalc is an RPN calculator for the terminal inspired by the [Suckless Philoso
 
 [Configuration](Configuration)
 
-[Release Notes](Release Notes)
+[Release Notes](Release-Notes)
