@@ -15,7 +15,7 @@
 
 ## Arch Linux
 
-RepoCalc is available in the [AUR](https://aur.archlinux.org/packages/repocalc/). To install on arch, make sure you have `base-devel` installed, then do:
+RepoCalc is available in the [AUR](https://aur.archlinux.org/packages/repocalc/). To install on Arch, make sure you have `base-devel` installed, then do:
 
 ```bash
 $ git clone https://aur.archlinux.org/repocalc
