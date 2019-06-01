@@ -5,4 +5,5 @@ RepoCalc is an RPN calculator inspired by the [Suckless Philosophy](https://suck
 
 # Pages
 [Installation](Installation)
+
 [Configuration](Configuration)
