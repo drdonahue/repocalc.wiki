@@ -37,7 +37,7 @@ sudo make install
 This will install RepoCalc and its manpage under /usr/local. You can change this path by setting the PREFIX variable when doing make install/uninstall (eg. `make PREFIX=/usr/bin install`), or change the value in config.mk. If you want to edit the flags for compatibility with other systems, you can change these settings in config.mk prior to building.
 
 If this process fails for any reason, please report it to the [Issues Page](https://github.com/drdonahue/repocalc/issues). Please include in the report:
--What operating system you are running (Linux disro, BSD, etc.)
+- What operating system you are running (Linux disro, BSD, etc.)
 - Your C standard library and version
 - Your C compiler and version
 - Your pkg-config version
