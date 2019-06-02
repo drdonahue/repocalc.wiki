@@ -8,7 +8,7 @@
 - ncurses (Tested on ncurses 5 and 6)
 
 ## Runtime Dependencies
-- ncurses (ncurses 6 tested)
+- ncurses (ncurses 5 and 6 tested)
 - C standard library (glibc tested)
 
 # Installation
