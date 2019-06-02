@@ -5,7 +5,7 @@
 - C standard library (glibc tested)
 - pkg-config
 - make
-- ncurses (Tested on ncurses 6)
+- ncurses (Tested on ncurses 5 and 6)
 
 ## Runtime Dependencies
 - ncurses (ncurses 6 tested)
